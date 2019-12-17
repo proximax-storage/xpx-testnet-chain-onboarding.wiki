@@ -1,4 +1,7 @@
-# Before you RUN this Sirius Blockchain peer:
+# Before you RUN this Sirius Blockchain peer...
+
+Follow the instructions below to setup your account keys, which is needed for blockchain validation in TESTNET.
+---
 
 ## Generate a keypair
 ```
